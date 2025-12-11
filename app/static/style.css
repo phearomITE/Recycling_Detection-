@@ -1,0 +1,113 @@
+/* Global layout */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f6f8;
+    color: #2c3e50;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 16px;
+}
+
+/* Header */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1f2d3d;
+}
+
+/* Upload form */
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input[type="file"] {
+    padding: 4px;
+}
+
+button {
+    padding: 8px 16px;
+    background-color: #1abc9c;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+button:hover {
+    background-color: #16a085;
+}
+
+/* Result card */
+.result {
+    max-width: 400px;
+    margin: 0 auto 20px auto;
+    background: #ffffff;
+    border-radius: 6px;
+    padding: 12px 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+th,
+td {
+    border: 1px solid #e0e6ed;
+    padding: 8px 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+th {
+    background: #ecf0f1;
+    font-weight: 600;
+}
+
+/* History list */
+h2 {
+    margin-top: 25px;
+    margin-bottom: 8px;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+ul li {
+    background: #ffffff;
+    margin-bottom: 4px;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 14px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    button {
+        width: 100%;
+    }
+}
